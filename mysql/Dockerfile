@@ -1,1 +1,1 @@
-FROM mysql:8.4-oracle
+FROM mysql:8.4.13-oracle

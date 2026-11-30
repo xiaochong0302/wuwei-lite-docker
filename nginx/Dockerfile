@@ -1,1 +1,1 @@
-FROM nginx:1.31-trixie
+FROM nginx:1.31.10-trixie
