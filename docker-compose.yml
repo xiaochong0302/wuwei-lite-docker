@@ -12,7 +12,6 @@ services:
       - /data/upload:/var/www/html/wuwei/public/upload
       - /data/record:/var/www/html/wuwei/public/record
       - ./nginx/nginx.conf:/etc/nginx/nginx.conf
-      - ./nginx/logrotate.sh:/etc/nginx/logrotate.sh
       - ./nginx/conf.d:/etc/nginx/conf.d
       - ./nginx/ssl:/etc/nginx/ssl
       - ./nginx/log:/var/log/nginx
